@@ -1,0 +1,9 @@
+# macOS and Windows
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor swap files and backups
+.*.swp
+.*.swo
+*~
