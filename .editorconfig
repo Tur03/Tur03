@@ -7,5 +7,5 @@ insert_final_newline = true
 trim_trailing_whitespace = true
 
 # Two trailing spaces can mark a hard line break in Markdown.
-[*.md]
+[*.{md,MD,markdown}]
 trim_trailing_whitespace = false
